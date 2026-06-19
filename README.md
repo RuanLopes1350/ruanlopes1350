@@ -55,7 +55,70 @@
 
 <br>
 
-## 🚀 `Projetos em Destaque`
+## 🦅 `Ecossistema Hermes`
+
+<div align="center">
+
+> **Gateway de E-mails Transacionais completo** focado em alta performance, segurança (Webhooks e Rotação Automática de Chaves) e *Developer Experience*.
+
+<table>
+<tr>
+<td width="50%">
+
+### ⚙️ Hermes API
+<a href="https://github.com/RuanLopes1350/hermes-api">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RuanLopes1350&repo=hermes-api&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
+</a>
+
+![Status](https://img.shields.io/badge/🟢_ONLINE-00ff00?style=flat-square&labelColor=0d1117)
+
+**Core do Gateway de E-mails Transacionais**
+
+`Node.js` `TypeScript` `Express` `PostgreSQL` `Prisma`
+
+</td>
+<td width="50%">
+
+### 💻 Hermes Front
+<a href="https://github.com/RuanLopes1350/hermes-front">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RuanLopes1350&repo=hermes-front&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
+</a>
+
+![Status](https://img.shields.io/badge/🔵_DEPLOYED-00fff5?style=flat-square&labelColor=0d1117)
+
+**Painel de Gestão e Dashboard**
+
+`Next.js` `React` `Tailwind` `Shadcn UI` `Zod`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+### 📦 Hermes Client SDK
+<a href="https://github.com/RuanLopes1350/hermes-client">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RuanLopes1350&repo=hermes-client&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="400"/>
+</a>
+<br>
+<a href="https://www.npmjs.com/package/@ruanlopes1350/hermes-client">
+  <img src="https://img.shields.io/npm/v/@ruanlopes1350/hermes-client?color=ff00ff&labelColor=0d1117&style=flat-square&logo=npm" alt="NPM Version" />
+</a>
+
+**SDK Oficial para Integração Segura e Webhooks**
+
+`TypeScript` `Node.js` `NPM` `SDK`
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<br>
+
+## 🚀 `Outros Projetos em Destaque`
 
 <div align="center">
 
@@ -63,18 +126,34 @@
 <tr>
 <td width="50%">
 
-### 📨 MailSender
-<a href="https://github.com/ruanlopes1350/mailsender">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ruanlopes1350&repo=mailsender&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
+### 🎫 Mural API
+<a href="https://github.com/RuanLopes1350/mural-api">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RuanLopes1350&repo=mural-api&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
 </a>
 
 ![Status](https://img.shields.io/badge/🟢_ONLINE-00ff00?style=flat-square&labelColor=0d1117)
 
-**Microserviço de envio de e-mails em massa**
+**Backend da Plataforma de Divulgação de Eventos**
 
-`Node.js` `TypeScript` `Redis` `BullMQ` `Docker` `Kubernetes`
+`Node.js` `Express` `MongoDB` `MinIO` `Zod`
 
 </td>
+<td width="50%">
+
+### 🎟️ Mural Front
+<a href="https://github.com/RuanLopes1350/mural-front">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RuanLopes1350&repo=mural-front&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
+</a>
+
+![Status](https://img.shields.io/badge/🔵_DEPLOYED-00fff5?style=flat-square&labelColor=0d1117)
+
+**Frontend do Mural Acadêmico de Eventos**
+
+`Next.js` `React` `Tailwind` `Next-Auth`
+
+</td>
+</tr>
+<tr>
 <td width="50%">
 
 ### 🛍️ Vitrine
@@ -89,8 +168,6 @@
 `Next.js` `MongoDB` `TypeScript` `JWT` `Swagger`
 
 </td>
-</tr>
-<tr>
 <td width="50%">
 
 ### 💼 Portfólio Hub
@@ -103,18 +180,6 @@
 **Central de controle de projetos**
 
 `React` `Tailwind CSS` `SSR`
-
-</td>
-<td width="50%">
-
-### 🔮 Em Breve...
-<div align="center">
-  <br>
-  <img src="https://media.giphy.com/media/3o7qE1YN7aBOFPRw8E/giphy.gif" width="80"/>
-  <br><br>
-  <code>// loading next_project...</code>
-  <br><br>
-</div>
 
 </td>
 </tr>

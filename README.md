@@ -74,7 +74,7 @@
 
 **Core do Gateway de E-mails Transacionais**
 
-`Node.js` `TypeScript` `Express` `PostgreSQL` `Prisma`
+`Node.js` `TypeScript` `Express` `PostgreSQL` `Drizzle ORM`
 
 </td>
 <td width="50%">

@@ -12,9 +12,8 @@
 
 <div align="center">
 
-```css
-/* > Terminal: ~/ruan-lopes */
-```
+## [ruanlopes.is-a.dev](https://ruanlopes.is-a.dev/)
+
 > 💬 *"Não busco reinventar a roda. Busco construir sistemas que funcionem."*
 
 </div>
@@ -41,7 +40,7 @@
 <div align="center">
 
 ### ⚡ Languages & Frameworks
-<img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,nodejs,express,nextjs,react&theme=dark" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,nodejs,express,nextjs,react,flutter&theme=dark" />
 
 ### 🔮 DevOps & Infrastructure  
 <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,kubernetes,redis,linux,git&theme=dark" />
@@ -67,7 +66,7 @@
 
 ### ⚙️ Hermes API
 <a href="https://github.com/RuanLopes1350/hermes-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RuanLopes1350&repo=hermes-api&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
+  <img src="https://raw.githubusercontent.com/RuanLopes1350/hermes-front/refs/heads/main/public/API.png" width="100%"/>
 </a>
 
 ![Status](https://img.shields.io/badge/🟢_ONLINE-00ff00?style=flat-square&labelColor=0d1117)
@@ -81,7 +80,7 @@
 
 ### 💻 Hermes Front
 <a href="https://github.com/RuanLopes1350/hermes-front">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RuanLopes1350&repo=hermes-front&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
+  <img src="https://raw.githubusercontent.com/RuanLopes1350/hermes-front/refs/heads/main/public/FRONTEND.png" width="100%"/>
 </a>
 
 ![Status](https://img.shields.io/badge/🔵_DEPLOYED-00fff5?style=flat-square&labelColor=0d1117)
@@ -97,7 +96,7 @@
 
 ### 📦 Hermes Client SDK
 <a href="https://github.com/RuanLopes1350/hermes-client">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RuanLopes1350&repo=hermes-client&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="400"/>
+  <img src="https://raw.githubusercontent.com/RuanLopes1350/hermes-front/refs/heads/main/public/SDK.png" width="400"/>
 </a>
 <br>
 <a href="https://www.npmjs.com/package/@ruanlopes1350/hermes-client">
@@ -126,70 +125,7 @@
 <tr>
 <td width="50%">
 
-### 🎫 Mural API
-<a href="https://github.com/RuanLopes1350/mural-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RuanLopes1350&repo=mural-api&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
-</a>
-
-![Status](https://img.shields.io/badge/🟢_ONLINE-00ff00?style=flat-square&labelColor=0d1117)
-
-**Backend da Plataforma de Divulgação de Eventos**
-
-`Node.js` `Express` `MongoDB` `MinIO` `Zod`
-
-</td>
-<td width="50%">
-
-### 🎟️ Mural Front
-<a href="https://github.com/RuanLopes1350/mural-front">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RuanLopes1350&repo=mural-front&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
-</a>
-
-![Status](https://img.shields.io/badge/🔵_DEPLOYED-00fff5?style=flat-square&labelColor=0d1117)
-
-**Frontend do Mural Acadêmico de Eventos**
-
-`Next.js` `React` `Tailwind` `Next-Auth`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🛍️ Vitrine
-<a href="https://github.com/ruanlopes1350/vitrine">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ruanlopes1350&repo=vitrine&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
-</a>
-
-![Status](https://img.shields.io/badge/🔵_DEPLOYED-00fff5?style=flat-square&labelColor=0d1117)
-
-**E-commerce Core com API documentada**
-
-`Next.js` `MongoDB` `TypeScript` `JWT` `Swagger`
-
-</td>
-<td width="50%">
-
-### 💼 Portfólio Hub
-<a href="https://github.com/ruanlopes1350/portifolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ruanlopes1350&repo=portifolio&theme=midnight-purple&hide_border=true&border_radius=10&bg_color=0d1117" width="100%"/>
-</a>
-
-![Status](https://img.shields.io/badge/🟠_ACTIVE-ff00ff?style=flat-square&labelColor=0d1117)
-
 **Central de controle de projetos**
-
-`React` `Tailwind CSS` `SSR`
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br>
 
 ## 📊 `GitHub Analytics`
 
@@ -213,7 +149,7 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <br>
-
+https://www.npmjs.com/package/@ruanlopes1350/hermes-client
 ## 🤝 `Vamos Conectar`
 
 <div align="center">

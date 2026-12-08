@@ -1,177 +1,149 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,25:1a0a2e,50:16213e,75:0f3460,100:0f0f0f&height=220&section=header&text=RUAN%20LOPES&fontSize=70&fontColor=00fff5&animation=fadeIn&fontAlignY=35&desc=Fullstack%20Developer&descAlignY=55&descSize=20&fontAlign=50&descAlign=50)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,25:1a0a2e,50:16213e,75:0f3460,100:0f0f0f&height=200&section=header&text=RUAN%20LOPES&fontSize=60&fontColor=00fff5&fontAlignY=35&desc=Back-end%20%2F%20Full%20Stack&descAlignY=58&descSize=20)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=FF00FF&center=true&vCenter=true&width=500&lines=%3E_+Fullstack+Developer;%3E_+Backend+Enthusiast;%3E_+Learning+by+Building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF00FF&center=true&vCenter=true&width=600&lines=%3E_+Node.js+%2B+TypeScript;%3E_+Docker+Swarm+%2B+Observabilidade;%3E_+Learning+by+Building" alt="Node.js, TypeScript, Docker Swarm" />
 
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-## [ruanlopes.is-a.dev](https://ruanlopes.is-a.dev/)
+<a href="https://ruanlopes.is-a.dev/"><img src="https://img.shields.io/badge/-Portfólio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00fff5" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/ruan-lopes-1350s"><img src="https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=ff00ff" alt="LinkedIn" /></a>
+<a href="mailto:intel.spec.lopes@gmail.com"><img src="https://img.shields.io/badge/-E--mail-0d1117?style=for-the-badge&logo=gmail&logoColor=00fff5" alt="E-mail" /></a>
 
 > 💬 *"Não busco reinventar a roda. Busco construir sistemas que funcionem."*
 
 </div>
 
-<br>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> &nbsp;`Sobre Mim`
+## 👨‍💻 `Sobre Mim`
 
-<div align="center">
+Sou desenvolvedor back-end / full stack de Vilhena (RO), aberto a trabalho remoto, híbrido ou relocação. Gosto de acompanhar o sistema inteiro: da modelagem do banco até o cluster em que ele roda.
 
-```TypeScript
-// Desenvolvedor fullstack com grande interesse por backend.
-// Construo o que me parece interessante, aprendo no caminho.
-```
-
-</div>
+- 🎓 Análise e Desenvolvimento de Sistemas no IFRO (2024–2026)
+- 🌎 Português nativo e inglês avançado (C1)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<br>
+## 💼 `Experiência`
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> &nbsp;`Tech Stack`
+### Analista de Sistemas, Infraestrutura · Grupo Netway `2026 – atual`
+- Projetei e implantei um cluster Docker Swarm com 9 VMs distribuídas entre cidades de RO e MT
+- Configurei Traefik, registry privado e armazenamento compatível com S3 (Garage)
+- Criei a stack de observabilidade com Prometheus, Grafana, Loki e alertas por e-mail
 
-<div align="center">
-
-### ⚡ Languages & Frameworks
-<img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,nodejs,express,nextjs,react,flutter&theme=dark" />
-
-### 🔮 DevOps & Infrastructure  
-<img src="https://go-skill-icons.vercel.app/api/icons?i=docker,kubernetes,redis,linux,git&theme=dark" />
-
-### 💾 Databases & Tools
-<img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb,mysql,postgres,vscode,postman,insomnia,github,vercel&theme=dark" />
-
-</div>
+### Desenvolvedor Júnior · FSLab / IFRO `2025 – 2026`
+- Pipelines de ETL em Python com Apache Airflow para o portal de transparência IFRO Dados
+- Data warehouse em PostgreSQL com SQL puro
+- Dashboards responsivos e acessíveis em Next.js e TypeScript
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br>
 
 ## 🦅 `Ecossistema Hermes`
 
-<div align="center">
+> **Gateway multi-tenant de e-mails transacionais**, em uso em projetos meus e de outro desenvolvedor.
 
-> **Gateway de E-mails Transacionais completo** focado em alta performance, segurança (Webhooks e Rotação Automática de Chaves) e *Developer Experience*.
+<div align="center">
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/RuanLopes1350/hermes-api"><img src="https://raw.githubusercontent.com/RuanLopes1350/hermes-front/refs/heads/main/public/API.png" width="100%" alt="hermes-api" /><br><b>⚙️ API</b></a></td>
+<td width="33%" align="center"><a href="https://github.com/RuanLopes1350/hermes-front"><img src="https://raw.githubusercontent.com/RuanLopes1350/hermes-front/refs/heads/main/public/FRONTEND.png" width="100%" alt="hermes-front" /><br><b>💻 Painel</b></a></td>
+<td width="33%" align="center"><a href="https://github.com/RuanLopes1350/hermes-client"><img src="https://raw.githubusercontent.com/RuanLopes1350/hermes-front/refs/heads/main/public/SDK.png" width="100%" alt="hermes-client" /><br><b>📦 SDK</b></a></td>
+</tr>
+</table>
+</div>
+
+- Envio assíncrono com workers BullMQ/Redis, separado da resposta HTTP
+- API Keys com hash Argon2id e tokens sensíveis cifrados com AES-256-GCM
+- Webhooks assinados com HMAC-SHA256 e rotação de chaves sem downtime
+- Templates MJML com edição ao vivo no painel
+- SDK com suporte a ESM e CJS, retentativas e erros tipados
+
+[![npm](https://img.shields.io/npm/v/@ruanlopes1350/hermes-client?style=flat-square&logo=npm&label=hermes-client&color=ff00ff&labelColor=0d1117)](https://www.npmjs.com/package/@ruanlopes1350/hermes-client)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🚀 `Outros Projetos`
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚙️ Hermes API
-<a href="https://github.com/RuanLopes1350/hermes-api">
-  <img src="https://raw.githubusercontent.com/RuanLopes1350/hermes-front/refs/heads/main/public/API.png" width="100%"/>
-</a>
+### [🛰️ SICAM](https://github.com/RuanLopes1350/sicam-api)
 
-![Status](https://img.shields.io/badge/🟢_ONLINE-00ff00?style=flat-square&labelColor=0d1117)
+Cartas-imagem de desmatamento a partir de satélite, com detecção por ΔNDVI. Em desenvolvimento para o Batalhão de Polícia Ambiental. ([front](https://github.com/RuanLopes1350/sicam-front))
 
-**Core do Gateway de E-mails Transacionais**
-
-`Node.js` `TypeScript` `Express` `PostgreSQL` `Drizzle ORM`
+`Fastify` `Next.js` `PostgreSQL` `BullMQ` `MapLibre`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💻 Hermes Front
-<a href="https://github.com/RuanLopes1350/hermes-front">
-  <img src="https://raw.githubusercontent.com/RuanLopes1350/hermes-front/refs/heads/main/public/FRONTEND.png" width="100%"/>
-</a>
+### [🖥️ fs-ssh](https://github.com/RuanLopes1350/fs-ssh)
 
-![Status](https://img.shields.io/badge/🔵_DEPLOYED-00fff5?style=flat-square&labelColor=0d1117)
+Cliente SSH/SFTP para Windows, Linux e macOS, com identidade visual por conexão e dados apenas locais.
 
-**Painel de Gestão e Dashboard**
-
-`Next.js` `React` `Tailwind` `Shadcn UI` `Zod`
+`Tauri` `Rust` `React` `SQLite`
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
+<td width="50%" valign="top">
 
-### 📦 Hermes Client SDK
-<a href="https://github.com/RuanLopes1350/hermes-client">
-  <img src="https://raw.githubusercontent.com/RuanLopes1350/hermes-front/refs/heads/main/public/SDK.png" width="400"/>
-</a>
-<br>
-<a href="https://www.npmjs.com/package/@ruanlopes1350/hermes-client">
-  <img src="https://img.shields.io/npm/v/@ruanlopes1350/hermes-client?color=ff00ff&labelColor=0d1117&style=flat-square&logo=npm" alt="NPM Version" />
-</a>
+### [🎵 Amphion](https://github.com/RuanLopes1350/amphion)
 
-**SDK Oficial para Integração Segura e Webhooks**
+App desktop que baixa áudio e vídeo do YouTube e normaliza o volume (EBU R128), com fila em tempo real.
 
-`TypeScript` `Node.js` `NPM` `SDK`
+`Tauri` `Rust` `React`
+
+</td>
+<td width="50%" valign="top">
+
+### [🏋️ Spotter](https://github.com/RuanLopes1350/spotter-mobile)
+
+App Android de treinos que conecta alunos e personal trainers, com chat e gráficos de evolução. ([API](https://github.com/RuanLopes1350/spotter-api))
+
+`Kotlin` `Jetpack Compose` `TypeScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🎉 IFRO Events](https://github.com/RuanLopes1350/mural-api)
+
+Plataforma de divulgação de eventos institucionais, com exibição em totem e QR Code. ([front](https://github.com/RuanLopes1350/mural-front))
+
+`Express` `MongoDB` `Jest` `Swagger`
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Bot para WhatsApp
+
+Em uso em grupos há mais de um ano: moderação, mídia, stickers e várias instâncias separadas.
+
+`Node.js` `Baileys`
 
 </td>
 </tr>
 </table>
 
-</div>
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<br>
-
-## 🚀 `Outros Projetos em Destaque`
+## ⚡ `Tech Stack`
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%">
+**Back-end e Front-end**
 
-**Central de controle de projetos**
+<img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,nodejs,express,fastify,nextjs,react,tailwind,python,rust,kotlin&theme=dark" alt="TypeScript, JavaScript, Node.js, Express, Fastify, Next.js, React, Tailwind, Python, Rust, Kotlin" />
 
-## 📊 `GitHub Analytics`
+**Dados e Filas**
 
-<div align="center">
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=ruanlopes1350&show_icons=true&count_private=true&hide_border=true&title_color=00fff5&icon_color=ff00ff&text_color=c9d1d9&bg_color=0d1117" alt="Ruan Lopes github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruanlopes1350&layout=compact&hide_border=true&title_color=00fff5&text_color=c9d1d9&bg_color=0d1117" />
-</div>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,redis,mongodb,sqlite&theme=dark" alt="PostgreSQL, Redis, MongoDB, SQLite" />
 
-<br>
+**Infraestrutura e Ferramentas**
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ruanlopes1350&hide_border=true&background=0D1117&ring=ff00ff&fire=00fff5&currStreakLabel=00fff5&sideLabels=c9d1d9&currStreakNum=ff00ff&sideNums=00fff5&dates=555555" alt="Ruan Lopes streak stats"/>
-</div>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=docker,traefik,prometheus,grafana,linux,git,github,gitlab&theme=dark" alt="Docker, Traefik, Prometheus, Grafana, Linux, Git, GitHub, GitLab" />
 
-<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,25:1a0a2e,50:16213e,75:0f3460,100:0f0f0f&height=120&section=footer" alt="" />
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ruanlopes1350&bg_color=0d1117&color=00fff5&line=ff00ff&point=00fff5&area=true&hide_border=true&area_color=1a0a2e" width="100%"/>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br>
-https://www.npmjs.com/package/@ruanlopes1350/hermes-client
-## 🤝 `Vamos Conectar`
-
-<div align="center">
-  
-  <a href="https://www.linkedin.com/in/ruan-lopes-1350s" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00fff5" />
-  </a>
-  &nbsp;
-  <a href="mailto:intel.spec.lopes@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=ff00ff" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/ruanlopes1350" target="_blank">
-    <img src="https://img.shields.io/badge/-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00fff5" />
-  </a>
-
-  <br><br>
-
-```css
-/* Thanks for visiting! */
-```
-  
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,25:1a0a2e,50:16213e,75:0f3460,100:0f0f0f&height=120&section=footer"/>
-  
 </div>
